@@ -1,0 +1,130 @@
+﻿{
+    "screens":  [
+                    {
+                        "name":  "projects/16828661639269843961/screens/ec60df30342e4d518951dd8cae277a22",
+                        "title":  "시작 화면",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/8f25e18cc8cb43bcbcefc5fd9e0d42c2",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLvwOc7LW--9Xz27g_-tnOoJbQtNmsr5jvL9_8QbMZCx4u3kV5J40c8O_pfGqu0BLybYaSUZJnlitwSFcR5b6Os31ql2LJVpFHFk5KkUoRWM0XR7_Rp4tb4UaVr-xqeYts5sKXUuFv2wNHb1FrO5s2HOjMEvfM8CISZGAEG7w9cZI03UQp2AXboP2_rtMATd_wcp4fgThfforvTjlGxCGfyiCTmFggz2_frHBGPrsnxDjV8-ctAFTne-vag"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/c174169bcfd54a42b9bbf3a89abe0475",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2U2NGUyNmIzYzJmODQwMGFhZDQ0N2M4ZGMwNDUzMTUzEgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "780",
+                        "height":  "2060",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/ca100c4679da46dcbdb3def397fba41b",
+                        "title":  "홈 대시보드",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/2226d0e8ee46404f97ed7381e16238e4",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLsMXB4ISxgyQM-4I31DMtHjShCmQ5wh1M-fUhlaXHBtpdtx5VXK2dEcZWMrmMCaoQjNTk50QX9hHn59NMxxJwyB7x5vVQ7CvDqfdSx6VyP4TnHx4jJO-loSqJ0qfSf9h9uwHNNbkVMyzPVHnR6UkcaNpG8Hl7L4wbAhRlo8PpKOFF5BuyplA2kfL2JppPDC8-guyOs3q_Ls1YTAbmMHOM-dw5Wvwp4fZtCmng6_tQkaoTH8ua4a6THMnAOv"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/4cbd3aca54d4419383cf4a148f4920ba",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzI4OWM2NWVhMzMyNzQyZGU4OTdkNjZmZmVlN2RhODA4EgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "780",
+                        "height":  "2148",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/da30ab20597e48b8bd745c2bb7cce1c8",
+                        "title":  "반려견 프로필",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/2753f1c96412454996fd80c733da1c0f",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLuF_nGq9AsX5dS3w9b0AQrL6oeyStLocqLrWSdnfzOt4hK1mMr51W0IDFdD5aVQ31yVn-qotNaeOj08vMtXnWzhGQYVHV4ebIg4kMpFFfQWCcPz4yBC28TPZdB6mutUS2kSenSXVI3-np3GmuTLJb7URWde8Ju42oumZlus-5ErJ588e3CnztTL-N3qXC0uM7rWqj6h0Rj8x3M9DDnRMs_dMhnLHoX-r8tk3BP7FP8s-VdI4VNsaYlNKjuE"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/3ae62b68647d40db87f4739c7c4db906",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzE0MjRjNmM5NzA5ODQxOTA5MmE1OGM3NGE2ZTAyNGVhEgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "780",
+                        "height":  "2158",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/a6b6af6647714af1abf3d4ebeede278f",
+                        "title":  "케어 기록 및 요약",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/ec94468e861d44eaba079ae3f4a70477",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLtO34wrgQoY-RAEb_kBbNsFuKW0IcxHMbtsacbPPRw1NiR5KSAJ2vb-zyUz8JES48uYExhXxhDZhYiqmqMum5-8MMl1XnuJ__Pi0_eoCAzOAcfh21R96tUpWeQ56ll_eezXmOl-io4ph8j0c7JCcqj_RydhSU7SWO7evsAdJOdQcyTw9qEXa6lwA78EixqwmveWXA5rn2i1mRWypOEQARz3QmzHTf15G-Daw_rW3T0a9tz-J2EaXTdxeF0"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/946c857dab064fd387ddadc4c554f2be",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzlkNWMwNmZhMGI4MjRlYTBhYmU0ODMxZTFkOGYxMTQ1EgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "780",
+                        "height":  "1768",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/1c040943d156475981715fd49178e97d",
+                        "title":  "케어 캘린더",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/0764292fd6c94919913b8867504bd90a",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLvkD3quteY7hpVqymNq6hiqVq2rHJTKzZ8tBTsxV6EIFdUBjw8tgLCdXSP0iFKz9nqbq7XOJa5R3puxUInDhfSNqBEWftp7LFtMYwNYaU8KPTnGD_3pb85zPahX0Qw_-6-PdzrySyfRXJvl4CHu6tRzqPYDFpzBvP3Zvcnzc3BH7kyc6Rr9yBjn2w64nMMCrutdhImfOr_xmc2hsGz7yxCBb6n5tkL9ZSsCEsxIbxUcWbKDfglhBGeXwd71"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/f714d2718e864c38bf996843be32e444",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzZiYWZmMTQzNzA3MzRiNjg4NGJhNDUzYzVlYjIxN2Q3EgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "780",
+                        "height":  "1830",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/f41294f5263c4fb98dd0de3a1507e68d",
+                        "title":  "일정 등록 및 상세",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/8af39bcda6f740dcbb02c9ef5e8d5e5d",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLt8R0-0iRWGt3f8pz-Sspv3RhpofrbUTJ1huJIGyNrsvv-whj9ZtFJw8F_juJy-rjI7KSyo5Wu8iZYDE865ost9y8az2vaAgxMiHLrIUYOBiuMmvIdNgt-rVeQNA0HMEQP_WGc7Rns6a3bGgWIbDI2-QajEiEDLwMLsWb_MuftHPPHz19O5C-SXLIs38MshuBdFEjpZelFIRT_1P3GERQxUTbLpxLTspUfOx53w1pqX4GjxVrzJvQWBQTtG"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/1827fa3899054e2c89878adaf15158f9",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzA5Yzg2NzUyYTY1ODRhNmU5YTdiNzgwNzM5YTJjZDlmEgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "780",
+                        "height":  "2618",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/95864a09ee0d4e0683e31b1aa41ebe99",
+                        "title":  "반려견 프로필 등록",
+                        "screenshot":  {
+                                           "name":  "projects/16828661639269843961/files/76ddd12eeccf43e0aca46e47bd70274d",
+                                           "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLvNWVkuvdGi3GpR46rswgTX6tfCq8K268UtO1x39ng2bplptdWg8C-G3NFlU1t-MticDd13-vr2XwAMNoUfKxDLrHCZtbjM06wgDbg1scHM_tq4D7xZnibxwhbcLAKqbkRy91oladAhQP7v5I7idzoybEgbGWJ9Hu6nbvhdIEgGhJoatp2h_aS7Rr1M92SgnUMl9nmQyIjSNxo3sPVI9n8rUEivwUlkHAG8BnDms_zKRYag2-hPWpEVJHmw"
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/7d4aba651a1d4932b0c54baf2efe4ac5",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzI2NWNhMjRlMDkxNjQ1YzE4OTQ3ZWFiNDZiMTgxOThkEgsSBxCLkdKW5QgYAZIBJAoKcHJvamVjdF9pZBIWQhQxNjgyODY2MTYzOTI2OTg0Mzk2MQ\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/html"
+                                     },
+                        "width":  "940",
+                        "height":  "2382",
+                        "deviceType":  "MOBILE"
+                    },
+                    {
+                        "name":  "projects/16828661639269843961/screens/17600547679037483761",
+                        "title":  "댕케어_캘린더_MVP_기획안_수정본.md",
+                        "screenshot":  {
+
+                                       },
+                        "htmlCode":  {
+                                         "name":  "projects/16828661639269843961/files/17600547679037484906",
+                                         "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBKOARIhYXBwX2NvbXBhbmlvbl91c2VyX3VwbG9hZGVkX2ZpbGVzGmkKM3VzZXJfdXBsb2FkZWRfaHRtbF8wMDA2NTUyMWM3NDMzNGZiMDFlZTViMDNkYzJkN2RiMBILEgcQi5HSluUIGAGSASQKCnByb2plY3RfaWQSFkIUMTY4Mjg2NjE2MzkyNjk4NDM5NjE\u0026filename=\u0026opi=89354086",
+                                         "mimeType":  "text/markdown"
+                                     },
+                        "width":  "780",
+                        "height":  "1768"
+                    }
+                ]
+}

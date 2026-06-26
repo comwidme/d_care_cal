@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>댕케어 캘린더 - 반려견 프로필 등록</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#651d00",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#e4e4cc",
+                        "text-main": "#3D4238",
+                        "on-surface": "#1a1c1a",
+                        "on-primary-container": "#213d0b",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f4f3f1",
+                        "success-green": "#87A96B",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#636451",
+                        "background": "#faf9f6",
+                        "on-tertiary-fixed-variant": "#822800",
+                        "inverse-surface": "#2f312f",
+                        "tertiary-fixed-dim": "#ffb59c",
+                        "secondary-fixed-dim": "#c8c8b0",
+                        "tertiary": "#a43c12",
+                        "on-primary-fixed": "#0b2000",
+                        "secondary": "#5e604d",
+                        "sage-deep": "#6B8E51",
+                        "primary-container": "#87a96b",
+                        "coral-muted": "#FF9F80",
+                        "surface-variant": "#e3e2e0",
+                        "surface-container": "#efeeeb",
+                        "secondary-container": "#e1e1c9",
+                        "text-secondary": "#7A7E74",
+                        "outline": "#74796c",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#486730",
+                        "error-container": "#ffdad6",
+                        "surface": "#faf9f6",
+                        "surface-dim": "#dbdad7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#aed18f",
+                        "tertiary-container": "#f97a4c",
+                        "outline-variant": "#c4c8ba",
+                        "primary-fixed": "#c9eea9",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-background": "#1a1c1a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#474836",
+                        "on-surface-variant": "#43483d",
+                        "primary-fixed-dim": "#aed18f",
+                        "surface-container-high": "#e9e8e5",
+                        "inverse-on-surface": "#f2f1ee",
+                        "mint-soft": "#D0E8D5",
+                        "primary": "#486730",
+                        "on-tertiary-fixed": "#380c00",
+                        "surface-bright": "#faf9f6",
+                        "on-secondary-fixed": "#1b1d0e",
+                        "on-primary-fixed-variant": "#314e1b",
+                        "missed-alert": "#FF7F50"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "card-gap": "12px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Noto Sans KR"],
+                        "label-md": ["Noto Sans KR"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Noto Sans KR"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-lg": ["Noto Sans KR"],
+                        "title-lg": ["Noto Sans KR"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-md": ["22px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-lg": ["18px", {"lineHeight": "26px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            vertical-align: middle;
+        }
+        .form-input-focus:focus-within {
+            border-color: #486730;
+            box-shadow: 0 0 0 4px rgba(72, 103, 48, 0.1);
+        }
+        input::placeholder, textarea::placeholder {
+            color: #c4c8ba;
+        }
+        .custom-toggle:checked + .toggle-bg {
+            background-color: #486730;
+        }
+        .custom-toggle:checked + .toggle-bg .toggle-dot {
+            transform: translateX(1.25rem);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- Top AppBar (from JSON guidance) -->
+<header class="docked full-width top-0 sticky z-50 bg-background flex justify-between items-center w-full px-container-margin py-md">
+<button class="flex items-center justify-center w-10 h-10 hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-primary text-[24px]">arrow_back</span>
+</button>
+<h1 class="text-headline-md font-headline-md font-bold text-primary">반려견 프로필 등록</h1>
+<div class="w-10"></div> <!-- Spacer for visual balance -->
+</header>
+<main class="flex-grow px-container-margin py-lg max-w-lg mx-auto w-full">
+<!-- Guide Section -->
+<section class="mb-xl text-center">
+<div class="inline-flex items-center justify-center w-16 h-16 bg-primary-container/20 rounded-full mb-md">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+<p class="text-title-lg font-title-lg text-text-main mb-xs">환영합니다!</p>
+<p class="text-body-md font-body-md text-text-secondary leading-relaxed">
+                맞춤 케어 일정을 만들기 위해<br/>반려견 정보를 입력해주세요.
+            </p>
+</section>
+<!-- Form Section -->
+<form class="space-y-lg pb-xl">
+<!-- Profile Image Placeholder (Visual Accent) -->
+<div class="flex flex-col items-center mb-xl">
+<div class="relative w-24 h-24 bg-surface-container rounded-full overflow-hidden border-2 border-dashed border-outline-variant flex items-center justify-center group cursor-pointer hover:border-primary transition-colors">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A soft-focus, high-quality photograph of a warm ivory room with natural lighting, focusing on a clean, empty dog profile photo placeholder. The aesthetic is modern and minimalist with a gentle, professional feel, using soft shadows and a sage green accent circle for a tactile, inviting user interface element." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1nVBDFf-amdIQLnihe2qQdOW5UG16vs6u9xwNKBvdUPJ7c6TTLzpn506KQg-O-crNORFSuQQfWAr1tbiYFjuD8f2brRKW4sTXEj4myiYhnpNzqXTT135zMbCTjfnQnx9VZd2vItIKmcP2GNic-nKRHPp9a582uRffy32Md1HwizVJiFoZkemJp0BxvneLQFoCgGLe7ozeITclBJPyCtVWKrInaENBlGjCbKQNewdb7zlu0XXZTO8fv1q0_knSWVOloWLIr5gFBSVb')"></div>
+<div class="relative z-10 flex flex-col items-center text-outline group-hover:text-primary">
+<span class="material-symbols-outlined text-[28px]">add_a_photo</span>
+<span class="text-label-md font-label-md mt-1">사진 추가</span>
+</div>
+</div>
+</div>
+<!-- Name Field -->
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary px-1">이름</label>
+<div class="bg-surface-container-low rounded-xl p-xs border border-transparent transition-all duration-300 focus-within:border-primary focus-within:bg-white shadow-sm">
+<input class="w-full bg-transparent border-none focus:ring-0 px-md py-sm text-body-lg font-body-lg text-on-surface" placeholder="아이의 이름을 입력하세요" type="text"/>
+</div>
+</div>
+<!-- Birth & Breed Row -->
+<div class="grid grid-cols-2 gap-card-gap">
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary px-1">생년월일</label>
+<div class="bg-surface-container-low rounded-xl p-xs border border-transparent transition-all duration-300 focus-within:border-primary focus-within:bg-white shadow-sm">
+<input class="w-full bg-transparent border-none focus:ring-0 px-md py-sm text-body-md font-body-md text-on-surface" type="date"/>
+</div>
+</div>
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary px-1">품종</label>
+<div class="bg-surface-container-low rounded-xl p-xs border border-transparent transition-all duration-300 focus-within:border-primary focus-within:bg-white shadow-sm">
+<input class="w-full bg-transparent border-none focus:ring-0 px-md py-sm text-body-md font-body-md text-on-surface" placeholder="예: 말티즈" type="text"/>
+</div>
+</div>
+</div>
+<!-- Gender Selection -->
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary px-1">성별</label>
+<div class="flex gap-card-gap">
+<label class="flex-1 cursor-pointer group">
+<input class="hidden peer" name="gender" type="radio" value="male"/>
+<div class="w-full py-md text-center rounded-xl bg-surface-container-low border border-transparent transition-all duration-200 peer-checked:bg-primary-container/20 peer-checked:border-primary peer-checked:text-primary text-on-surface-variant font-title-md shadow-sm">
+                            남아
+                        </div>
+</label>
+<label class="flex-1 cursor-pointer group">
+<input class="hidden peer" name="gender" type="radio" value="female"/>
+<div class="w-full py-md text-center rounded-xl bg-surface-container-low border border-transparent transition-all duration-200 peer-checked:bg-primary-container/20 peer-checked:border-primary peer-checked:text-primary text-on-surface-variant font-title-md shadow-sm">
+                            여아
+                        </div>
+</label>
+</div>
+</div>
+<!-- Weight & Neutering Row -->
+<div class="grid grid-cols-2 gap-card-gap items-end">
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary px-1">체중 (kg)</label>
+<div class="bg-surface-container-low rounded-xl p-xs border border-transparent transition-all duration-300 focus-within:border-primary focus-within:bg-white shadow-sm flex items-center">
+<input class="w-full bg-transparent border-none focus:ring-0 px-md py-sm text-body-md font-body-md text-on-surface" placeholder="0.0" step="0.1" type="number"/>
+<span class="pr-md text-outline-variant font-label-md">kg</span>
+</div>
+</div>
+<div class="space-y-sm">
+<div class="flex items-center justify-between bg-surface-container-low rounded-xl px-md py-[14px] border border-transparent shadow-sm">
+<span class="text-body-md font-body-md text-on-surface-variant">중성화 여부</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only custom-toggle" type="checkbox"/>
+<div class="toggle-bg w-11 h-6 bg-outline-variant rounded-full transition-colors duration-200">
+<div class="toggle-dot absolute top-[2px] left-[2px] bg-white w-5 h-5 rounded-full transition-transform duration-200 shadow-sm"></div>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Health Notes -->
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary px-1">건강 특이사항</label>
+<div class="bg-surface-container-low rounded-xl p-xs border border-transparent transition-all duration-300 focus-within:border-primary focus-within:bg-white shadow-sm">
+<textarea class="w-full bg-transparent border-none focus:ring-0 px-md py-sm text-body-md font-body-md text-on-surface resize-none" placeholder="알러지, 수술 이력 등 주의가 필요한 내용을 적어주세요." rows="4"></textarea>
+</div>
+</div>
+</form>
+</main>
+<!-- Bottom Action Area -->
+<footer class="sticky bottom-0 bg-background/80 backdrop-blur-md px-container-margin pt-md pb-xl space-y-md">
+<div class="flex flex-col items-center gap-sm">
+<button class="w-full py-lg bg-primary text-on-primary rounded-xl font-title-lg shadow-[0_8px_20px_rgba(72,103,48,0.2)] active:scale-[0.98] transition-all duration-200">
+                프로필 저장하기
+            </button>
+<p class="text-label-md font-label-md text-text-secondary opacity-70">
+                나중에 수정할 수 있어요.
+            </p>
+</div>
+</footer>
+<!-- Decorative atmospheric background element -->
+<div class="fixed top-20 -right-20 w-64 h-64 bg-primary-fixed-dim/20 blur-[100px] -z-10 rounded-full"></div>
+<div class="fixed bottom-40 -left-20 w-48 h-48 bg-coral-muted/10 blur-[80px] -z-10 rounded-full"></div>
+<script>
+        // Simple micro-interaction for form inputs
+        document.querySelectorAll('input, textarea').forEach(input => {
+            input.addEventListener('focus', () => {
+                input.closest('.bg-surface-container-low')?.classList.add('shadow-md');
+            });
+            input.addEventListener('blur', () => {
+                input.closest('.bg-surface-container-low')?.classList.remove('shadow-md');
+            });
+        });
+
+        // Click handler for profile image placeholder
+        const profileUploader = document.querySelector('.cursor-pointer.group');
+        profileUploader.addEventListener('click', () => {
+            console.log('Profile image upload triggered');
+            // Mock interaction feedback
+            profileUploader.style.transform = 'scale(0.95)';
+            setTimeout(() => profileUploader.style.transform = 'scale(1)', 100);
+        });
+    </script>
+</body></html>

@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "home-dashboard",
+    "title":  "홈 대시보드",
+    "screenId":  "ca100c4679da46dcbdb3def397fba41b",
+    "name":  "projects/16828661639269843961/screens/ca100c4679da46dcbdb3def397fba41b",
+    "width":  "780",
+    "height":  "2148",
+    "htmlFile":  "screens/home-dashboard.html",
+    "screenshotFile":  "assets/home-dashboard.png"
+}

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>댕케어 캘린더 - 일정 등록</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-container": "#651d00",
+                "surface-container-highest": "#e3e2e0",
+                "on-error": "#ffffff",
+                "secondary-fixed": "#e4e4cc",
+                "text-main": "#3D4238",
+                "on-surface": "#1a1c1a",
+                "on-primary-container": "#213d0b",
+                "error": "#ba1a1a",
+                "surface-container-low": "#f4f3f1",
+                "success-green": "#87A96B",
+                "on-tertiary": "#ffffff",
+                "on-secondary-container": "#636451",
+                "background": "#faf9f6",
+                "on-tertiary-fixed-variant": "#822800",
+                "inverse-surface": "#2f312f",
+                "tertiary-fixed-dim": "#ffb59c",
+                "secondary-fixed-dim": "#c8c8b0",
+                "tertiary": "#a43c12",
+                "on-primary-fixed": "#0b2000",
+                "secondary": "#5e604d",
+                "sage-deep": "#6B8E51",
+                "primary-container": "#87a96b",
+                "coral-muted": "#FF9F80",
+                "surface-variant": "#e3e2e0",
+                "surface-container": "#efeeeb",
+                "secondary-container": "#e1e1c9",
+                "text-secondary": "#7A7E74",
+                "outline": "#74796c",
+                "on-error-container": "#93000a",
+                "surface-tint": "#486730",
+                "error-container": "#ffdad6",
+                "surface": "#faf9f6",
+                "surface-dim": "#dbdad7",
+                "surface-container-lowest": "#ffffff",
+                "on-secondary": "#ffffff",
+                "inverse-primary": "#aed18f",
+                "tertiary-container": "#f97a4c",
+                "outline-variant": "#c4c8ba",
+                "primary-fixed": "#c9eea9",
+                "tertiary-fixed": "#ffdbcf",
+                "on-background": "#1a1c1a",
+                "on-primary": "#ffffff",
+                "on-secondary-fixed-variant": "#474836",
+                "on-surface-variant": "#43483d",
+                "primary-fixed-dim": "#aed18f",
+                "surface-container-high": "#e9e8e5",
+                "inverse-on-surface": "#f2f1ee",
+                "mint-soft": "#D0E8D5",
+                "primary": "#486730",
+                "on-tertiary-fixed": "#380c00",
+                "surface-bright": "#faf9f6",
+                "on-secondary-fixed": "#1b1d0e",
+                "on-primary-fixed-variant": "#314e1b",
+                "missed-alert": "#FF7F50"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "12px",
+                "2xl": "16px",
+                "full": "9999px"
+            },
+            "spacing": {
+                "sm": "8px",
+                "card-gap": "12px",
+                "xs": "4px",
+                "md": "16px",
+                "xl": "32px",
+                "base": "4px",
+                "lg": "24px",
+                "container-margin": "20px"
+            },
+            "fontFamily": {
+                "title-md": ["Noto Sans KR"],
+                "label-md": ["Noto Sans KR"],
+                "headline-md": ["Plus Jakarta Sans"],
+                "body-md": ["Noto Sans KR"],
+                "headline-lg": ["Plus Jakarta Sans"],
+                "headline-lg-mobile": ["Plus Jakarta Sans"],
+                "body-lg": ["Noto Sans KR"],
+                "title-lg": ["Noto Sans KR"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+      }
+      .hide-scrollbar::-webkit-scrollbar { display: none; }
+      .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      
+      /* Toggle Switch Custom Styles */
+      .toggle-checkbox:checked {
+        right: 0;
+        border-color: #486730;
+      }
+      .toggle-checkbox:checked + .toggle-label {
+        background-color: #486730;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 sticky z-50 bg-background dark:bg-background flex justify-between items-center w-full px-container-margin py-md">
+<button class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed">일정 등록</h1>
+<button class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-container-margin pt-sm">
+<!-- Form Section -->
+<section class="space-y-lg">
+<!-- 일정명 -->
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary ml-xs">일정명</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-2xl px-md py-4 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all placeholder:text-outline/50" placeholder="예: 뭉치 심장사상충약 먹는 날" type="text"/>
+</div>
+<!-- 유형 선택 -->
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary ml-xs">유형 선택</label>
+<div class="grid grid-cols-5 gap-card-gap">
+<!-- Types -->
+<button class="flex flex-col items-center gap-xs p-sm bg-primary-container/20 rounded-2xl border-2 border-primary group transition-all scale-95">
+<span class="material-symbols-outlined text-primary" data-icon="vaccines">vaccines</span>
+<span class="text-[11px] font-medium text-primary">예방접종</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm bg-surface-container-low rounded-2xl border-2 border-transparent hover:border-outline-variant group transition-all">
+<span class="material-symbols-outlined text-outline" data-icon="pest_control">pest_control</span>
+<span class="text-[11px] font-medium text-text-secondary">구충</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm bg-surface-container-low rounded-2xl border-2 border-transparent hover:border-outline-variant group transition-all">
+<span class="material-symbols-outlined text-outline" data-icon="content_cut">content_cut</span>
+<span class="text-[11px] font-medium text-text-secondary">미용</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm bg-surface-container-low rounded-2xl border-2 border-transparent hover:border-outline-variant group transition-all">
+<span class="material-symbols-outlined text-outline" data-icon="medical_services">medical_services</span>
+<span class="text-[11px] font-medium text-text-secondary">병원</span>
+</button>
+<button class="flex flex-col items-center gap-xs p-sm bg-surface-container-low rounded-2xl border-2 border-transparent hover:border-outline-variant group transition-all">
+<span class="material-symbols-outlined text-outline" data-icon="pets">pets</span>
+<span class="text-[11px] font-medium text-text-secondary">산책</span>
+</button>
+</div>
+</div>
+<!-- 날짜 및 시간 -->
+<div class="grid grid-cols-2 gap-md">
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary ml-xs">날짜</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-2xl px-md py-4 focus:border-primary outline-none" type="date" value="2024-05-20"/>
+</div>
+</div>
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary ml-xs">시간</label>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-2xl px-md py-4 focus:border-primary outline-none" type="time" value="10:00"/>
+</div>
+</div>
+</div>
+<!-- 반복 및 알림 -->
+<div class="bg-surface-container-low rounded-2xl p-md space-y-md">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-text-secondary text-[20px]" data-icon="event_repeat">event_repeat</span>
+<span class="text-body-md font-medium">반복 설정</span>
+</div>
+<select class="bg-transparent border-none text-primary font-bold focus:ring-0 cursor-pointer">
+<option>없음</option>
+<option>매주</option>
+<option>매월</option>
+</select>
+</div>
+<div class="h-[1px] bg-outline-variant/30 w-full"></div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-text-secondary text-[20px]" data-icon="notifications_active">notifications_active</span>
+<span class="text-body-md font-medium">알림 설정</span>
+</div>
+<select class="bg-transparent border-none text-primary font-bold focus:ring-0 cursor-pointer">
+<option>당일 오전 9시</option>
+<option>1일 전</option>
+<option>1시간 전</option>
+</select>
+</div>
+</div>
+<!-- 완료 여부 스위치 -->
+<div class="flex justify-between items-center bg-mint-soft/30 border border-mint-soft rounded-2xl p-md">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-sage-deep" data-icon="task_alt">task_alt</span>
+<span class="text-body-md font-semibold text-primary">미리 완료로 표시</span>
+</div>
+<div class="relative inline-block w-12 h-6 transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 transition-all duration-300" id="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-outline-variant cursor-pointer transition-colors duration-300" for="toggle"></label>
+</div>
+</div>
+<!-- 메모 -->
+<div class="space-y-sm">
+<label class="text-label-md font-label-md text-text-secondary ml-xs">메모</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded-2xl px-md py-md focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none" placeholder="특이사항이나 준비물을 적어주세요." rows="3"></textarea>
+</div>
+<!-- 추천 영역 -->
+<div class="space-y-md">
+<h3 class="text-title-lg font-title-lg text-text-main flex items-center gap-xs">
+<span class="material-symbols-outlined text-coral-muted" data-icon="auto_awesome">auto_awesome</span>
+                    이런 케어 어때요?
+                </h3>
+<div class="flex overflow-x-auto gap-md hide-scrollbar pb-xs">
+<!-- Tip Card 1 -->
+<div class="flex-shrink-0 w-64 bg-white rounded-2xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.03)] border border-surface-container-high space-y-sm">
+<div class="w-full h-32 rounded-xl overflow-hidden mb-sm bg-surface-container">
+<div class="bg-cover bg-center w-full h-full" data-alt="A macro close-up photograph of a professional dog grooming kit featuring silver scissors and a soft brush laid on a clean mint-colored towel. The lighting is bright and airy, creating a soft-modernism professional spa atmosphere with a focus on hygiene and care. The background is a blurred warm ivory interior." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvWwzodWE-U_J-8MxtJXbJGJazG59DF0YeXJYo9PCIWXaQT06cMXVlylbb4viwX_bPJNb8QnKclJuQ2GOekAIULEFWGR7lLXzMdYIicvyy2dFqACgjm3tUQQHJpelgJ1lz3nDA-82qnHL4R8EnkTn3Q9_PoxuXcK2rCONj9UBJS3jNsov3YHO9gCgwLXudbFzuyNL0oWIxfWTpi_3Lm9UH1jLKfYO8ndqkpzZPOE0_lKGeec0BLkg6aKvMRCudEYaZrX99jciwC__9')"></div>
+</div>
+<div class="flex items-center gap-xs">
+<span class="px-2 py-0.5 bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold rounded-full">Grooming Tip</span>
+</div>
+<p class="text-body-md font-semibold">위생미용 주기는 4주가 적당해요</p>
+<p class="text-label-md text-text-secondary">발바닥 털과 발톱 관리는 슬개골 탈구 예방에 필수적입니다.</p>
+</div>
+<!-- Tip Card 2 -->
+<div class="flex-shrink-0 w-64 bg-white rounded-2xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.03)] border border-surface-container-high space-y-sm">
+<div class="w-full h-32 rounded-xl overflow-hidden mb-sm bg-surface-container">
+<div class="bg-cover bg-center w-full h-full" data-alt="A serene scene showing a small organic pill bottle labeled 'Pet Wellness' and a single heart-shaped treat on a minimalist light wood table. Soft golden sunlight streams in from a window, highlighting the reliable gentleness and empathetic care routine. The overall aesthetic is clean, warm, and inviting for pet owners." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAOKYVi-BVOBjxg-11pNxw2R_Qmbmh5DqXgyH6T6X_S1geowu2XnHgur985W6IGMJGqknxVhoZ20OCVdJueG1trxZcw6A22w7R4cUqLdrZO2i-Yojw2SwZdwKCxtAIhWiF2fTdNu2iEj6F3pEz8vgINBPyOVTyDV_UuWVusTNjGdWMSlMCQf5MuBX7S1PPO1rdo2koyQeSGJs2sy_z0gZ-067aVFU71-k603fhvMCGSkh9NupuWAR4Yb8amcsG2XaAsKWC0xspVKs-')"></div>
+</div>
+<div class="flex items-center gap-xs">
+<span class="px-2 py-0.5 bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold rounded-full">Health Tip</span>
+</div>
+<p class="text-body-md font-semibold">구충제는 매달 같은 날에!</p>
+<p class="text-label-md text-text-secondary">심장사상충 예방은 1년 내내 꾸준히 관리하는 것이 가장 안전합니다.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Action Button Container -->
+<div class="fixed bottom-0 left-0 w-full p-container-margin bg-gradient-to-t from-background via-background/95 to-transparent z-40">
+<div class="max-w-md mx-auto">
+<button class="w-full h-14 bg-primary text-on-primary font-title-md rounded-2xl shadow-lg shadow-primary/20 hover:opacity-90 active:scale-[0.98] transition-all flex items-center justify-center gap-sm">
+                저장하기
+            </button>
+</div>
+</div>
+<script>
+        // Micro-interaction for type selection
+        const typeButtons = document.querySelectorAll('.grid-cols-5 button');
+        typeButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                typeButtons.forEach(b => {
+                    b.classList.remove('bg-primary-container/20', 'border-primary', 'scale-95');
+                    b.classList.add('bg-surface-container-low', 'border-transparent');
+                    b.querySelector('span:first-child').classList.remove('text-primary');
+                    b.querySelector('span:first-child').classList.add('text-outline');
+                    b.querySelector('span:last-child').classList.remove('text-primary');
+                    b.querySelector('span:last-child').classList.add('text-text-secondary');
+                });
+                btn.classList.add('bg-primary-container/20', 'border-primary', 'scale-95');
+                btn.classList.remove('bg-surface-container-low', 'border-transparent');
+                btn.querySelector('span:first-child').classList.add('text-primary');
+                btn.querySelector('span:first-child').classList.remove('text-outline');
+                btn.querySelector('span:last-child').classList.add('text-primary');
+                btn.querySelector('span:last-child').classList.remove('text-text-secondary');
+            });
+        });
+
+        // Toggle micro-animation logic
+        const toggleInput = document.getElementById('toggle');
+        toggleInput.addEventListener('change', function() {
+            if(this.checked) {
+                // Potential for adding success toast or haptic feedback call
+            }
+        });
+    </script>
+</body></html>

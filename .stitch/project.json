@@ -1,0 +1,221 @@
+﻿{
+    "name":  "projects/16828661639269843961",
+    "title":  "댕케어 캘린더 UI",
+    "visibility":  "PRIVATE",
+    "createTime":  "2026-06-26T05:57:03.943730Z",
+    "updateTime":  "2026-06-26T07:52:07.256302Z",
+    "projectType":  "TEXT_TO_UI_PRO",
+    "thumbnailScreenshot":  {
+                                "name":  "projects/16828661639269843961/files/76ddd12eeccf43e0aca46e47bd70274d",
+                                "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLvNWVkuvdGi3GpR46rswgTX6tfCq8K268UtO1x39ng2bplptdWg8C-G3NFlU1t-MticDd13-vr2XwAMNoUfKxDLrHCZtbjM06wgDbg1scHM_tq4D7xZnibxwhbcLAKqbkRy91oladAhQP7v5I7idzoybEgbGWJ9Hu6nbvhdIEgGhJoatp2h_aS7Rr1M92SgnUMl9nmQyIjSNxo3sPVI9n8rUEivwUlkHAG8BnDms_zKRYag2-hPWpEVJHmw"
+                            },
+    "origin":  "STITCH",
+    "deviceType":  "MOBILE",
+    "designTheme":  {
+                        "colorMode":  "LIGHT",
+                        "font":  "PLUS_JAKARTA_SANS",
+                        "roundness":  "ROUND_EIGHT",
+                        "customColor":  "#87a96b",
+                        "headlineFont":  "PLUS_JAKARTA_SANS",
+                        "bodyFont":  "NOTO_SANS",
+                        "labelFont":  "NOTO_SANS",
+                        "namedColors":  {
+                                            "background":  "#faf9f6",
+                                            "coral-muted":  "#FF9F80",
+                                            "error":  "#ba1a1a",
+                                            "error_container":  "#ffdad6",
+                                            "inverse_on_surface":  "#f2f1ee",
+                                            "inverse_primary":  "#aed18f",
+                                            "inverse_surface":  "#2f312f",
+                                            "mint-soft":  "#D0E8D5",
+                                            "missed-alert":  "#FF7F50",
+                                            "on_background":  "#1a1c1a",
+                                            "on_error":  "#ffffff",
+                                            "on_error_container":  "#93000a",
+                                            "on_primary":  "#ffffff",
+                                            "on_primary_container":  "#213d0b",
+                                            "on_primary_fixed":  "#0b2000",
+                                            "on_primary_fixed_variant":  "#314e1b",
+                                            "on_secondary":  "#ffffff",
+                                            "on_secondary_container":  "#636451",
+                                            "on_secondary_fixed":  "#1b1d0e",
+                                            "on_secondary_fixed_variant":  "#474836",
+                                            "on_surface":  "#1a1c1a",
+                                            "on_surface_variant":  "#43483d",
+                                            "on_tertiary":  "#ffffff",
+                                            "on_tertiary_container":  "#651d00",
+                                            "on_tertiary_fixed":  "#380c00",
+                                            "on_tertiary_fixed_variant":  "#822800",
+                                            "outline":  "#74796c",
+                                            "outline_variant":  "#c4c8ba",
+                                            "primary":  "#486730",
+                                            "primary_container":  "#87a96b",
+                                            "primary_fixed":  "#c9eea9",
+                                            "primary_fixed_dim":  "#aed18f",
+                                            "sage-deep":  "#6B8E51",
+                                            "secondary":  "#5e604d",
+                                            "secondary_container":  "#e1e1c9",
+                                            "secondary_fixed":  "#e4e4cc",
+                                            "secondary_fixed_dim":  "#c8c8b0",
+                                            "success-green":  "#87A96B",
+                                            "surface":  "#faf9f6",
+                                            "surface_bright":  "#faf9f6",
+                                            "surface_container":  "#efeeeb",
+                                            "surface_container_high":  "#e9e8e5",
+                                            "surface_container_highest":  "#e3e2e0",
+                                            "surface_container_low":  "#f4f3f1",
+                                            "surface_container_lowest":  "#ffffff",
+                                            "surface_dim":  "#dbdad7",
+                                            "surface_tint":  "#486730",
+                                            "surface_variant":  "#e3e2e0",
+                                            "tertiary":  "#a43c12",
+                                            "tertiary_container":  "#f97a4c",
+                                            "tertiary_fixed":  "#ffdbcf",
+                                            "tertiary_fixed_dim":  "#ffb59c",
+                                            "text-main":  "#3D4238",
+                                            "text-secondary":  "#7A7E74"
+                                        },
+                        "designMd":  "---\nname: Warm Care System\ncolors:\n  surface: \u0027#faf9f6\u0027\n  surface-dim: \u0027#dbdad7\u0027\n  surface-bright: \u0027#faf9f6\u0027\n  surface-container-lowest: \u0027#ffffff\u0027\n  surface-container-low: \u0027#f4f3f1\u0027\n  surface-container: \u0027#efeeeb\u0027\n  surface-container-high: \u0027#e9e8e5\u0027\n  surface-container-highest: \u0027#e3e2e0\u0027\n  on-surface: \u0027#1a1c1a\u0027\n  on-surface-variant: \u0027#43483d\u0027\n  inverse-surface: \u0027#2f312f\u0027\n  inverse-on-surface: \u0027#f2f1ee\u0027\n  outline: \u0027#74796c\u0027\n  outline-variant: \u0027#c4c8ba\u0027\n  surface-tint: \u0027#486730\u0027\n  primary: \u0027#486730\u0027\n  on-primary: \u0027#ffffff\u0027\n  primary-container: \u0027#87a96b\u0027\n  on-primary-container: \u0027#213d0b\u0027\n  inverse-primary: \u0027#aed18f\u0027\n  secondary: \u0027#5e604d\u0027\n  on-secondary: \u0027#ffffff\u0027\n  secondary-container: \u0027#e1e1c9\u0027\n  on-secondary-container: \u0027#636451\u0027\n  tertiary: \u0027#a43c12\u0027\n  on-tertiary: \u0027#ffffff\u0027\n  tertiary-container: \u0027#f97a4c\u0027\n  on-tertiary-container: \u0027#651d00\u0027\n  error: \u0027#ba1a1a\u0027\n  on-error: \u0027#ffffff\u0027\n  error-container: \u0027#ffdad6\u0027\n  on-error-container: \u0027#93000a\u0027\n  primary-fixed: \u0027#c9eea9\u0027\n  primary-fixed-dim: \u0027#aed18f\u0027\n  on-primary-fixed: \u0027#0b2000\u0027\n  on-primary-fixed-variant: \u0027#314e1b\u0027\n  secondary-fixed: \u0027#e4e4cc\u0027\n  secondary-fixed-dim: \u0027#c8c8b0\u0027\n  on-secondary-fixed: \u0027#1b1d0e\u0027\n  on-secondary-fixed-variant: \u0027#474836\u0027\n  tertiary-fixed: \u0027#ffdbcf\u0027\n  tertiary-fixed-dim: \u0027#ffb59c\u0027\n  on-tertiary-fixed: \u0027#380c00\u0027\n  on-tertiary-fixed-variant: \u0027#822800\u0027\n  background: \u0027#faf9f6\u0027\n  on-background: \u0027#1a1c1a\u0027\n  surface-variant: \u0027#e3e2e0\u0027\n  mint-soft: \u0027#D0E8D5\u0027\n  sage-deep: \u0027#6B8E51\u0027\n  coral-muted: \u0027#FF9F80\u0027\n  text-main: \u0027#3D4238\u0027\n  text-secondary: \u0027#7A7E74\u0027\n  success-green: \u0027#87A96B\u0027\n  missed-alert: \u0027#FF7F50\u0027\ntypography:\n  headline-lg:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 28px\n    fontWeight: \u0027700\u0027\n    lineHeight: 36px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 22px\n    fontWeight: \u0027600\u0027\n    lineHeight: 30px\n    letterSpacing: -0.01em\n  title-lg:\n    fontFamily: Noto Sans KR\n    fontSize: 18px\n    fontWeight: \u0027600\u0027\n    lineHeight: 26px\n  title-md:\n    fontFamily: Noto Sans KR\n    fontSize: 16px\n    fontWeight: \u0027600\u0027\n    lineHeight: 24px\n  body-lg:\n    fontFamily: Noto Sans KR\n    fontSize: 16px\n    fontWeight: \u0027400\u0027\n    lineHeight: 24px\n  body-md:\n    fontFamily: Noto Sans KR\n    fontSize: 14px\n    fontWeight: \u0027400\u0027\n    lineHeight: 22px\n  label-md:\n    fontFamily: Noto Sans KR\n    fontSize: 12px\n    fontWeight: \u0027500\u0027\n    lineHeight: 16px\n    letterSpacing: 0.02em\n  headline-lg-mobile:\n    fontFamily: Plus Jakarta Sans\n    fontSize: 24px\n    fontWeight: \u0027700\u0027\n    lineHeight: 32px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  container-margin: 20px\n  card-gap: 12px\n---\n\n## Brand \u0026 Style\n\nThe design system is built on a foundation of **\"Reliable Gentleness.\"** It bridges the gap between a playful pet app and a professional care-taking tool. The brand personality is empathetic, organized, and encouraging, aimed at pet owners who view their dogs as family members and seek a stress-free way to manage health routines.\n\nThe visual style is **Soft-Modernism**. It utilizes organic shapes and a warm, low-contrast palette to reduce cognitive load. Key characteristics include:\n- **Tactile Softness:** Elements feel touchable through generous rounding and soft, diffused shadows.\n- **Purposeful Minimalism:** High whitespace to ensure that care schedules and medical alerts remain the focus.\n- **Friendly Professionalism:** Clean layouts that evoke trust, avoiding overly childish graphics in favor of sophisticated, illustrative accents.\n\n## Colors\n\nThe palette is inspired by nature and home comfort. \n\n- **Primary (Sage Green):** Symbolizes health, growth, and calm. It is used for primary actions, progress indicators, and \"Completed\" states.\n- **Secondary \u0026 Neutral (Cream \u0026 Ivory):** These form the \"Paper\" of the UI, creating a warm, non-clinical background that is easier on the eyes than pure white.\n- **Point Color (Coral):** Used sparingly to draw attention to \"Missed Schedules\" or high-priority alerts. It provides a warm contrast to the green tones without feeling aggressive.\n- **Mint Soft:** Used for subtle backgrounds, secondary tags, or large decorative surfaces to maintain a fresh, airy feel.\n\n## Typography\n\nThis design system uses a dual-font approach to balance personality with legibility.\n\n- **Plus Jakarta Sans** is used for headlines and English numerals. Its soft, rounded geometric forms echo the \"rounded card\" UI style and feel welcoming.\n- **Noto Sans KR** is the workhorse for all Korean body text and labels. It is selected for its exceptional clarity and neutral professional tone, ensuring that health records and care instructions are easily digestible.\n\n**Scaling Rules:**\n- Titles should use a tighter letter-spacing for a more \"designed\" feel.\n- Body text maintains standard tracking to ensure accessibility for a wide range of age groups.\n- Mobile views should prioritize `headline-lg-mobile` to prevent text wrapping issues on smaller devices.\n\n## Layout \u0026 Spacing\n\nThe layout follows a **Fluid-Responsive Card** model optimized for mobile-first usage.\n\n- **Rhythm:** A 4px baseline grid ensures consistent vertical rhythm.\n- **Margins:** Screens use a 20px side margin to provide breathing room and prevent the \"cramped\" feeling often found in data-heavy calendar apps.\n- **Grid:** A standard 12-column fluid grid is used for desktop/tablet, but on mobile, elements typically span the full width (minus margins) or are arranged in 2-column \"Mini Cards\" for quick stats.\n- **Safe Areas:** Interactive elements like the Bottom Navigation and the Floating Action Button (+) adhere to strict safe-area heights to ensure thumb-reachability.\n\n## Elevation \u0026 Depth\n\nVisual hierarchy is achieved through **Tonal Layering and Soft Shadows** rather than harsh lines.\n\n- **Surface Strategy:** The primary background uses `warm-ivory`. Cards use `white` or `cream-beige` to create a tiered stacking effect.\n- **Shadows:** Use \"Ambient Shadows\"—very low opacity (8-10%) with a hint of the primary green or coral tint. These should have a large blur radius (12px+) to make cards feel like they are gently floating.\n- **Contextual Elevation:**\n    - **Level 0 (Background):** Ivory base.\n    - **Level 1 (Cards):** White surfaces with soft shadows.\n    - **Level 2 (Active/Selected):** Sage Green borders or slight elevation increase.\n    - **Level 3 (Navigation/Overlays):** Fixed elements with a backdrop blur (glassmorphism) of 10px to maintain context of the content underneath.\n\n## Shapes\n\nThe shape language is **Organic and Friendly**. Sharp corners are avoided to maintain the \"caring\" brand personality.\n\n- **Standard Cards:** Use `rounded-lg` (16px) as the default for a friendly, modern look.\n- **Buttons \u0026 Chips:** Use `rounded-xl` or full \"Pill\" shapes for action-oriented elements to distinguish them from informational cards.\n- **Input Fields:** Should mirror the card roundedness (16px) to maintain a cohesive visual language within forms.\n\n## Components\n\n### Buttons\n- **Primary:** Sage Green background, white text, 16px corner radius. Used for \"Save\" or \"Complete.\"\n- **Secondary:** Cream Beige background with a subtle Sage Green outline. Used for \"Cancel\" or \"Edit.\"\n- **Floating Action Button (+):** A perfect circle or soft-square with a strong Sage Green background and a subtle elevation shadow.\n\n### Cards (Dog Summary \u0026 Schedule)\n- Cards are the core container. They should have a 16px corner radius and 16px internal padding.\n- **Missed Task Card:** Uses a thin Coral border or a small Coral indicator dot to signify urgency.\n\n### Chips \u0026 Tags\n- Use for \"Schedule Type\" (e.g., Hospital, Walk). \n- Pill-shaped with a low-opacity version of the category color and high-contrast text.\n\n### Input Fields\n- Soft, off-white background with a 1px Sage-tinted border. \n- Focused state should use a 2px Sage Green border with a soft outer glow.\n\n### Iconography\n- **Style:** Linear, 2px stroke width, rounded terminals.\n- **Metaphors:** Use a \"Paw\" for general dog care, a \"Stethoscope\" for hospital visits, and a \"Heart\" for health logs. Icons should be encased in a soft-colored circle when used as category markers.\n\n### Bottom Navigation\n- Fixed height (approx 80px including safe area).\n- Active state indicated by the icon changing to the Primary Sage color and a small dot appearing underneath.",
+                        "colorVariant":  "FIDELITY",
+                        "overridePrimaryColor":  "#87a96b",
+                        "overrideSecondaryColor":  "#f5f5dc",
+                        "overrideTertiaryColor":  "#ff7f50",
+                        "overrideNeutralColor":  "#faf9f6",
+                        "spacingScale":  2,
+                        "typography":  {
+                                           "body-lg":  {
+                                                           "fontFamily":  "Noto Sans KR",
+                                                           "fontSize":  "16px",
+                                                           "fontWeight":  "400",
+                                                           "lineHeight":  "24px"
+                                                       },
+                                           "body-md":  {
+                                                           "fontFamily":  "Noto Sans KR",
+                                                           "fontSize":  "14px",
+                                                           "fontWeight":  "400",
+                                                           "lineHeight":  "22px"
+                                                       },
+                                           "headline-lg":  {
+                                                               "fontFamily":  "Plus Jakarta Sans",
+                                                               "fontSize":  "28px",
+                                                               "fontWeight":  "700",
+                                                               "lineHeight":  "36px",
+                                                               "letterSpacing":  "-0.02em"
+                                                           },
+                                           "headline-lg-mobile":  {
+                                                                      "fontFamily":  "Plus Jakarta Sans",
+                                                                      "fontSize":  "24px",
+                                                                      "fontWeight":  "700",
+                                                                      "lineHeight":  "32px"
+                                                                  },
+                                           "headline-md":  {
+                                                               "fontFamily":  "Plus Jakarta Sans",
+                                                               "fontSize":  "22px",
+                                                               "fontWeight":  "600",
+                                                               "lineHeight":  "30px",
+                                                               "letterSpacing":  "-0.01em"
+                                                           },
+                                           "label-md":  {
+                                                            "fontFamily":  "Noto Sans KR",
+                                                            "fontSize":  "12px",
+                                                            "fontWeight":  "500",
+                                                            "lineHeight":  "16px",
+                                                            "letterSpacing":  "0.02em"
+                                                        },
+                                           "title-lg":  {
+                                                            "fontFamily":  "Noto Sans KR",
+                                                            "fontSize":  "18px",
+                                                            "fontWeight":  "600",
+                                                            "lineHeight":  "26px"
+                                                        },
+                                           "title-md":  {
+                                                            "fontFamily":  "Noto Sans KR",
+                                                            "fontSize":  "16px",
+                                                            "fontWeight":  "600",
+                                                            "lineHeight":  "24px"
+                                                        }
+                                       },
+                        "spacing":  {
+                                        "base":  "4px",
+                                        "card-gap":  "12px",
+                                        "container-margin":  "20px",
+                                        "lg":  "24px",
+                                        "md":  "16px",
+                                        "sm":  "8px",
+                                        "xl":  "32px",
+                                        "xs":  "4px"
+                                    },
+                        "headlineFontFamily":  "Plus Jakarta Sans",
+                        "bodyFontFamily":  "Noto Sans",
+                        "labelFontFamily":  "Noto Sans"
+                    },
+    "screenInstances":  [
+                            {
+                                "id":  "1c040943d156475981715fd49178e97d",
+                                "sourceScreen":  "projects/16828661639269843961/screens/1c040943d156475981715fd49178e97d",
+                                "x":  3230,
+                                "width":  390,
+                                "height":  915
+                            },
+                            {
+                                "id":  "6f3a4018-9b21-47d2-8e45-02c8969996b5",
+                                "sourceScreen":  "projects/16828661639269843961/screens/17600547679037483761",
+                                "width":  780,
+                                "height":  1768,
+                                "type":  "SCREEN_INSTANCE"
+                            },
+                            {
+                                "id":  "95864a09ee0d4e0683e31b1aa41ebe99",
+                                "sourceScreen":  "projects/16828661639269843961/screens/95864a09ee0d4e0683e31b1aa41ebe99",
+                                "x":  2776,
+                                "width":  390,
+                                "height":  988
+                            },
+                            {
+                                "id":  "a6b6af6647714af1abf3d4ebeede278f",
+                                "sourceScreen":  "projects/16828661639269843961/screens/a6b6af6647714af1abf3d4ebeede278f",
+                                "x":  4138,
+                                "width":  390,
+                                "height":  884
+                            },
+                            {
+                                "id":  "assets_722b80625db941b7b099bf3477339f12",
+                                "x":  844,
+                                "width":  960,
+                                "height":  540,
+                                "sourceAsset":  "assets/722b80625db941b7b099bf3477339f12",
+                                "type":  "DESIGN_SYSTEM_INSTANCE"
+                            },
+                            {
+                                "id":  "ca100c4679da46dcbdb3def397fba41b",
+                                "sourceScreen":  "projects/16828661639269843961/screens/ca100c4679da46dcbdb3def397fba41b",
+                                "x":  2322,
+                                "width":  390,
+                                "height":  1074
+                            },
+                            {
+                                "id":  "da30ab20597e48b8bd745c2bb7cce1c8",
+                                "sourceScreen":  "projects/16828661639269843961/screens/da30ab20597e48b8bd745c2bb7cce1c8",
+                                "x":  4592,
+                                "width":  390,
+                                "height":  1079
+                            },
+                            {
+                                "id":  "ec60df30342e4d518951dd8cae277a22",
+                                "sourceScreen":  "projects/16828661639269843961/screens/ec60df30342e4d518951dd8cae277a22",
+                                "x":  1868,
+                                "width":  390,
+                                "height":  1030
+                            },
+                            {
+                                "id":  "f41294f5263c4fb98dd0de3a1507e68d",
+                                "sourceScreen":  "projects/16828661639269843961/screens/f41294f5263c4fb98dd0de3a1507e68d",
+                                "x":  3684,
+                                "width":  390,
+                                "height":  1309
+                            }
+                        ],
+    "metadata":  {
+                     "userRole":  "OWNER"
+                 }
+}

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>댕케어 캘린더 - 케어 기록/요약</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#651d00",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#e4e4cc",
+                        "text-main": "#3D4238",
+                        "on-surface": "#1a1c1a",
+                        "on-primary-container": "#213d0b",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f4f3f1",
+                        "success-green": "#87A96B",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#636451",
+                        "background": "#faf9f6",
+                        "on-tertiary-fixed-variant": "#822800",
+                        "inverse-surface": "#2f312f",
+                        "tertiary-fixed-dim": "#ffb59c",
+                        "secondary-fixed-dim": "#c8c8b0",
+                        "tertiary": "#a43c12",
+                        "on-primary-fixed": "#0b2000",
+                        "secondary": "#5e604d",
+                        "sage-deep": "#6B8E51",
+                        "primary-container": "#87a96b",
+                        "coral-muted": "#FF9F80",
+                        "surface-variant": "#e3e2e0",
+                        "surface-container": "#efeeeb",
+                        "secondary-container": "#e1e1c9",
+                        "text-secondary": "#7A7E74",
+                        "outline": "#74796c",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#486730",
+                        "error-container": "#ffdad6",
+                        "surface": "#faf9f6",
+                        "surface-dim": "#dbdad7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#aed18f",
+                        "tertiary-container": "#f97a4c",
+                        "outline-variant": "#c4c8ba",
+                        "primary-fixed": "#c9eea9",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-background": "#1a1c1a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#474836",
+                        "on-surface-variant": "#43483d",
+                        "primary-fixed-dim": "#aed18f",
+                        "surface-container-high": "#e9e8e5",
+                        "inverse-on-surface": "#f2f1ee",
+                        "mint-soft": "#D0E8D5",
+                        "primary": "#486730",
+                        "on-tertiary-fixed": "#380c00",
+                        "surface-bright": "#faf9f6",
+                        "on-secondary-fixed": "#1b1d0e",
+                        "on-primary-fixed-variant": "#314e1b",
+                        "missed-alert": "#FF7F50"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "card-gap": "12px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Noto Sans KR"],
+                        "label-md": ["Noto Sans KR"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Noto Sans KR"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-lg": ["Noto Sans KR"],
+                        "title-lg": ["Noto Sans KR"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-md": ["22px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-lg": ["18px", {"lineHeight": "26px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .tab-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-[100px]">
+<!-- Top App Bar -->
+<header class="docked full-width top-0 sticky z-50 bg-background dark:bg-background flex justify-between items-center w-full px-container-margin py-md">
+<div class="flex items-center gap-sm">
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">arrow_back</span>
+</button>
+<h1 class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed">케어 기록/요약</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed">notifications</span>
+</button>
+</header>
+<main class="px-container-margin mt-sm">
+<!-- Dog Summary Mini Card (Asymmetric Layout) -->
+<section class="mb-lg">
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_20px_rgba(107,142,81,0.06)] flex items-center gap-md border border-outline-variant/30">
+<div class="relative w-16 h-16 shrink-0">
+<img class="w-full h-full object-cover rounded-full border-2 border-primary-container" data-alt="A professional studio portrait of a friendly Golden Retriever looking directly at the camera with a gentle expression. The background is a soft, out-of-focus warm ivory tone, maintaining the design's Reliable Gentleness aesthetic. The lighting is bright and airy, highlighting the dog's soft fur texture. The overall mood is welcoming, clean, and professional, fitting for a premium pet care application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5OVRiJX-4sKzlWV6JjOmnGy71UN0mfAN1Du2jgxEZ3iMPgDGBGaZ8ioRqbg87QUsGHynTGZJxj3iqjnhTJhZRdWt3n9z2Z2Wy90xOOpcGMUOAtL5vqVP6fR4JGZB4U2QG4fOPTMx7y_xBaHkjWMD-_RqMLifZbiOxVQnZcsLsXQh7cZdYBSVuUy4P75YlS2ALEQjrxXa1UrJ9xcctWr0rFRKwT1RRla7dg_8zXrz0r8ghT3eQuCFqkpjd-FpVnzGhbeDiXFTNsnWV"/>
+<div class="absolute bottom-0 right-0 bg-primary w-5 h-5 rounded-full flex items-center justify-center border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-[12px] text-on-primary" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+</div>
+<div class="flex flex-col">
+<h2 class="font-title-lg text-title-lg text-main">초코 <span class="text-label-md font-label-md text-text-secondary bg-secondary-container/50 px-2 py-0.5 rounded-full ml-1">5.2kg</span></h2>
+<p class="text-body-md text-text-secondary">푸들 · 3살 · 수컷</p>
+<div class="flex gap-xs mt-1">
+<span class="w-2 h-2 rounded-full bg-success-green animate-pulse"></span>
+<span class="text-label-md font-label-md text-success-green">오늘 모든 케어 완료</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Tabs Interface -->
+<section class="mb-md sticky top-[72px] z-40 bg-background/95 backdrop-blur-sm py-2">
+<div class="flex p-1 bg-surface-container rounded-xl">
+<button class="tab-transition flex-1 py-2 text-center rounded-lg font-title-md text-title-md text-primary bg-surface-container-lowest shadow-sm" id="tab-list" onclick="switchTab('list')">
+                    기록 목록
+                </button>
+<button class="tab-transition flex-1 py-2 text-center rounded-lg font-title-md text-title-md text-text-secondary hover:text-primary" id="tab-summary" onclick="switchTab('summary')">
+                    월간 요약
+                </button>
+</div>
+</section>
+<!-- List View (Default) -->
+<div class="space-y-card-gap" id="view-list">
+<!-- Date Group 1 -->
+<div class="space-y-sm">
+<p class="text-label-md font-label-md text-text-secondary px-1">오늘, 11월 12일</p>
+<!-- Card: Hospital -->
+<div class="bg-surface-container-lowest p-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.03)] border-l-4 border-tertiary">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]">medical_services</span>
+</div>
+<span class="font-title-md text-title-md text-main">병원 방문</span>
+</div>
+<span class="text-label-md font-label-md text-text-secondary">오전 10:30</span>
+</div>
+<p class="text-body-md text-text-main mb-md">피부 상태 확인 및 알러지 약 처방 완료. 경과가 좋습니다.</p>
+<div class="flex flex-wrap gap-xs">
+<span class="px-2 py-1 bg-tertiary-container/10 text-tertiary text-label-md font-label-md rounded-full">정기검진</span>
+<span class="px-2 py-1 bg-surface-container text-text-secondary text-label-md font-label-md rounded-full">처방약 포함</span>
+</div>
+</div>
+<!-- Card: Grooming -->
+<div class="bg-surface-container-lowest p-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.03)] border-l-4 border-primary">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">content_cut</span>
+</div>
+<span class="font-title-md text-title-md text-main">미용</span>
+</div>
+<span class="text-label-md font-label-md text-text-secondary">오후 02:00</span>
+</div>
+<p class="text-body-md text-text-main mb-md">발톱 정리 및 발바닥 털 밀기. 얌전하게 잘 받음.</p>
+<div class="flex gap-xs">
+<span class="px-2 py-1 bg-primary-container/10 text-primary text-label-md font-label-md rounded-full">위생미용</span>
+</div>
+</div>
+</div>
+<!-- Date Group 2 -->
+<div class="space-y-sm mt-lg">
+<p class="text-label-md font-label-md text-text-secondary px-1">어제, 11월 11일</p>
+<!-- Card: Health Memo -->
+<div class="bg-surface-container-lowest p-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.03)] border-l-4 border-coral-muted">
+<div class="flex justify-between items-start mb-sm">
+<div class="flex items-center gap-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<span class="font-title-md text-title-md text-main">건강 메모</span>
+</div>
+<span class="text-label-md font-label-md text-text-secondary">저녁 08:45</span>
+</div>
+<p class="text-body-md text-text-main">식욕 양호함. 사료 80g 깨끗이 비움. 변 상태도 정상.</p>
+</div>
+</div>
+</div>
+<!-- Summary View (Hidden by default) -->
+<div class="hidden space-y-lg animate-in fade-in duration-500" id="view-summary">
+<!-- Monthly Dashboard (Bento Grid Style) -->
+<div class="grid grid-cols-2 gap-card-gap">
+<!-- Large Status Card -->
+<div class="col-span-2 bg-primary p-lg rounded-3xl text-on-primary relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-label-md font-label-md opacity-80 mb-1">이번 달 케어 달성도</p>
+<h3 class="text-headline-lg font-headline-lg">86%</h3>
+<div class="w-full bg-white/20 h-2 rounded-full mt-md overflow-hidden">
+<div class="bg-white h-full rounded-full w-[86%]"></div>
+</div>
+<div class="flex justify-between mt-sm text-label-md font-label-md">
+<span>완료 12개</span>
+<span>미완료 2개</span>
+</div>
+</div>
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
+</div>
+<!-- Small Stat: Hospital -->
+<div class="bg-surface-container-low p-md rounded-2xl flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-tertiary mb-1">festival</span>
+<p class="text-label-md font-label-md text-text-secondary">병원 방문</p>
+<p class="text-title-lg font-title-lg text-main">1회</p>
+</div>
+<!-- Small Stat: Walk -->
+<div class="bg-surface-container-low p-md rounded-2xl flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-primary mb-1">directions_walk</span>
+<p class="text-label-md font-label-md text-text-secondary">산책</p>
+<p class="text-title-lg font-title-lg text-main">8회</p>
+</div>
+<!-- Progress Chart Placeholder -->
+<div class="col-span-2 bg-surface-container-lowest border border-outline-variant/30 p-md rounded-2xl">
+<div class="flex justify-between items-center mb-md">
+<h4 class="font-title-md text-title-md text-main">주간 활동량</h4>
+<span class="text-label-md font-label-md text-primary">+12% vs 지난주</span>
+</div>
+<div class="h-32 flex items-end justify-between px-md pb-xs">
+<div class="w-6 bg-surface-container rounded-t-lg h-24"></div>
+<div class="w-6 bg-surface-container rounded-t-lg h-16"></div>
+<div class="w-6 bg-surface-container rounded-t-lg h-28"></div>
+<div class="w-6 bg-primary-container rounded-t-lg h-32"></div>
+<div class="w-6 bg-surface-container rounded-t-lg h-20"></div>
+<div class="w-6 bg-surface-container rounded-t-lg h-24"></div>
+<div class="w-6 bg-surface-container rounded-t-lg h-12"></div>
+</div>
+<div class="flex justify-between text-[10px] text-text-secondary mt-2 px-1">
+<span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span><span>일</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-24 right-container-margin w-14 h-14 bg-primary text-on-primary rounded-full shadow-lg flex items-center justify-center z-[60] active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined text-[32px]">add</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-sm pb-safe h-[80px] bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md z-50 rounded-t-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-4 py-1">
+<span class="material-symbols-outlined">home</span>
+<span class="text-label-md font-label-md">홈</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-4 py-1">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-label-md font-label-md">캘린더</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-4 py-1">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-label-md font-label-md">추가</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-semibold hover:bg-primary-container/20 rounded-xl transition-colors px-4 py-1 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<span class="text-label-md font-label-md">기록</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-4 py-1">
+<span class="material-symbols-outlined">person</span>
+<span class="text-label-md font-label-md">프로필</span>
+</button>
+</nav>
+<script>
+        function switchTab(view) {
+            const listBtn = document.getElementById('tab-list');
+            const summaryBtn = document.getElementById('tab-summary');
+            const listView = document.getElementById('view-list');
+            const summaryView = document.getElementById('view-summary');
+
+            if (view === 'list') {
+                // UI State
+                listBtn.classList.add('bg-surface-container-lowest', 'shadow-sm', 'text-primary');
+                listBtn.classList.remove('text-text-secondary');
+                summaryBtn.classList.remove('bg-surface-container-lowest', 'shadow-sm', 'text-primary');
+                summaryBtn.classList.add('text-text-secondary');
+                
+                // Content State
+                listView.classList.remove('hidden');
+                summaryView.classList.add('hidden');
+            } else {
+                // UI State
+                summaryBtn.classList.add('bg-surface-container-lowest', 'shadow-sm', 'text-primary');
+                summaryBtn.classList.remove('text-text-secondary');
+                listBtn.classList.remove('bg-surface-container-lowest', 'shadow-sm', 'text-primary');
+                listBtn.classList.add('text-text-secondary');
+                
+                // Content State
+                listView.classList.add('hidden');
+                summaryView.classList.remove('hidden');
+            }
+        }
+    </script>
+</body></html>

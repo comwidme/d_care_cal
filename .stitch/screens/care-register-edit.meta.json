@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "care-register-edit",
+    "title":  "케어 기록 및 요약",
+    "screenId":  "a6b6af6647714af1abf3d4ebeede278f",
+    "name":  "projects/16828661639269843961/screens/a6b6af6647714af1abf3d4ebeede278f",
+    "width":  "780",
+    "height":  "1768",
+    "htmlFile":  "screens/care-register-edit.html",
+    "screenshotFile":  "assets/care-register-edit.png"
+}

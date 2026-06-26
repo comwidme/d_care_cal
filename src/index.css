@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-headline: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'Noto Sans KR', system-ui, sans-serif;
+
+  --color-background: #faf9f6;
+  --color-surface: #faf9f6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f4f3f1;
+  --color-surface-container: #efeeeb;
+  --color-on-surface: #1a1c1a;
+  --color-on-surface-variant: #43483d;
+  --color-outline: #74796c;
+  --color-outline-variant: #c4c8ba;
+  --color-primary: #486730;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #87a96b;
+  --color-on-primary-container: #213d0b;
+  --color-secondary: #5e604d;
+  --color-secondary-container: #e1e1c9;
+  --color-tertiary: #a43c12;
+  --color-tertiary-container: #f97a4c;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-mint-soft: #d0e8d5;
+  --color-sage-deep: #6b8e51;
+  --color-coral-muted: #ff9f80;
+  --color-missed-alert: #ff7f50;
+  --color-text-main: #3d4238;
+  --color-text-secondary: #7a7e74;
+  --color-success-green: #87a96b;
+
+  --radius-card: 1rem;
+  --spacing-container: 1.25rem;
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    @apply m-0 min-h-dvh bg-background font-body text-on-surface;
+  }
+
+  #root {
+    @apply min-h-dvh;
+  }
+}

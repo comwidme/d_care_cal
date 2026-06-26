@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "start",
+    "title":  "시작 화면",
+    "screenId":  "ec60df30342e4d518951dd8cae277a22",
+    "name":  "projects/16828661639269843961/screens/ec60df30342e4d518951dd8cae277a22",
+    "width":  "780",
+    "height":  "2060",
+    "htmlFile":  "screens/start.html",
+    "screenshotFile":  "assets/start.png"
+}

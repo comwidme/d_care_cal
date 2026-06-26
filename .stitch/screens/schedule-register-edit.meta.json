@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "schedule-register-edit",
+    "title":  "일정 등록 및 상세",
+    "screenId":  "f41294f5263c4fb98dd0de3a1507e68d",
+    "name":  "projects/16828661639269843961/screens/f41294f5263c4fb98dd0de3a1507e68d",
+    "width":  "780",
+    "height":  "2618",
+    "htmlFile":  "screens/schedule-register-edit.html",
+    "screenshotFile":  "assets/schedule-register-edit.png"
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>댕케어 캘린더 UI — Stitch Export</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", system-ui, sans-serif;
+      background: #faf9f6;
+      color: #1a1c1a;
+    }
+    header {
+      padding: 24px 20px 12px;
+      border-bottom: 1px solid #e3e2e0;
+      background: #fff;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.5rem; }
+    p { margin: 0; color: #7a7e74; font-size: 0.95rem; }
+    main { padding: 20px; max-width: 1200px; margin: 0 auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: #fff;
+      border: 1px solid #e3e2e0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(72, 103, 48, 0.08);
+      transition: transform 0.15s ease;
+    }
+    a.card:hover { transform: translateY(-2px); }
+    img { width: 100%; display: block; background: #f4f3f1; }
+    .meta { padding: 14px 16px; }
+    .meta strong { display: block; margin-bottom: 4px; }
+    .meta span { font-size: 0.85rem; color: #7a7e74; }
+    .links { margin-top: 16px; display: flex; gap: 12px; flex-wrap: wrap; }
+    .links a { color: #486730; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>댕케어 캘린더 UI</h1>
+    <p>Stitch 프로젝트 <code>16828661639269843961</code> — 8개 화면 export</p>
+    <div class="links">
+      <a href="design-system.md">design-system.md</a>
+      <a href="project.json">project.json</a>
+      <a href="manifest.json">manifest.json</a>
+    </div>
+  </header>
+  <main>
+    <div class="grid" id="grid"></div>
+  </main>
+  <script>
+    fetch('./manifest.json')
+      .then((r) => r.json())
+      .then((items) => {
+        const grid = document.getElementById('grid');
+        for (const item of items) {
+          const a = document.createElement('a');
+          a.className = 'card';
+          a.href = item.htmlFile;
+          a.target = '_blank';
+          a.innerHTML = `
+            <img src="${item.screenshotFile}" alt="${item.title}" loading="lazy" />
+            <div class="meta">
+              <strong>${item.title}</strong>
+              <span>${item.slug} · ${item.width}×${item.height}</span>
+            </div>`;
+          grid.appendChild(a);
+        }
+      });
+  </script>
+</body>
+</html>

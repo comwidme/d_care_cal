@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "profile-register",
+    "title":  "반려견 프로필 등록",
+    "screenId":  "95864a09ee0d4e0683e31b1aa41ebe99",
+    "name":  "projects/16828661639269843961/screens/95864a09ee0d4e0683e31b1aa41ebe99",
+    "width":  "940",
+    "height":  "2382",
+    "htmlFile":  "screens/profile-register.html",
+    "screenshotFile":  "assets/profile-register.png"
+}

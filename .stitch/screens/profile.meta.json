@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "profile",
+    "title":  "반려견 프로필",
+    "screenId":  "da30ab20597e48b8bd745c2bb7cce1c8",
+    "name":  "projects/16828661639269843961/screens/da30ab20597e48b8bd745c2bb7cce1c8",
+    "width":  "780",
+    "height":  "2158",
+    "htmlFile":  "screens/profile.html",
+    "screenshotFile":  "assets/profile.png"
+}

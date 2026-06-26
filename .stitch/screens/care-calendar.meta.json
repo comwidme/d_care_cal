@@ -1,0 +1,10 @@
+﻿{
+    "slug":  "care-calendar",
+    "title":  "케어 캘린더",
+    "screenId":  "1c040943d156475981715fd49178e97d",
+    "name":  "projects/16828661639269843961/screens/1c040943d156475981715fd49178e97d",
+    "width":  "780",
+    "height":  "1830",
+    "htmlFile":  "screens/care-calendar.html",
+    "screenshotFile":  "assets/care-calendar.png"
+}

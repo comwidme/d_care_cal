@@ -1,0 +1,74 @@
+﻿[
+    {
+        "slug":  "start",
+        "title":  "시작 화면",
+        "screenId":  "ec60df30342e4d518951dd8cae277a22",
+        "width":  "780",
+        "height":  "2060",
+        "htmlFile":  "screens/start.html",
+        "screenshotFile":  "assets/start.png"
+    },
+    {
+        "slug":  "home-dashboard",
+        "title":  "홈 대시보드",
+        "screenId":  "ca100c4679da46dcbdb3def397fba41b",
+        "width":  "780",
+        "height":  "2148",
+        "htmlFile":  "screens/home-dashboard.html",
+        "screenshotFile":  "assets/home-dashboard.png"
+    },
+    {
+        "slug":  "profile",
+        "title":  "반려견 프로필",
+        "screenId":  "da30ab20597e48b8bd745c2bb7cce1c8",
+        "width":  "780",
+        "height":  "2158",
+        "htmlFile":  "screens/profile.html",
+        "screenshotFile":  "assets/profile.png"
+    },
+    {
+        "slug":  "care-register-edit",
+        "title":  "케어 기록 및 요약",
+        "screenId":  "a6b6af6647714af1abf3d4ebeede278f",
+        "width":  "780",
+        "height":  "1768",
+        "htmlFile":  "screens/care-register-edit.html",
+        "screenshotFile":  "assets/care-register-edit.png"
+    },
+    {
+        "slug":  "care-calendar",
+        "title":  "케어 캘린더",
+        "screenId":  "1c040943d156475981715fd49178e97d",
+        "width":  "780",
+        "height":  "1830",
+        "htmlFile":  "screens/care-calendar.html",
+        "screenshotFile":  "assets/care-calendar.png"
+    },
+    {
+        "slug":  "schedule-register-edit",
+        "title":  "일정 등록 및 상세",
+        "screenId":  "f41294f5263c4fb98dd0de3a1507e68d",
+        "width":  "780",
+        "height":  "2618",
+        "htmlFile":  "screens/schedule-register-edit.html",
+        "screenshotFile":  "assets/schedule-register-edit.png"
+    },
+    {
+        "slug":  "profile-register",
+        "title":  "반려견 프로필 등록",
+        "screenId":  "95864a09ee0d4e0683e31b1aa41ebe99",
+        "width":  "940",
+        "height":  "2382",
+        "htmlFile":  "screens/profile-register.html",
+        "screenshotFile":  "assets/profile-register.png"
+    },
+    {
+        "slug":  "mvp-plan-summary",
+        "title":  "댕케어_캘린더_MVP_기획안_수정본.md",
+        "screenId":  "17600547679037483761",
+        "width":  "780",
+        "height":  "1768",
+        "htmlFile":  "screens/mvp-plan-summary.html",
+        "screenshotFile":  "assets/mvp-plan-summary.png"
+    }
+]

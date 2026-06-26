@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>반려견 프로필 - 댕케어 캘린더</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#651d00",
+                        "surface-container-highest": "#e3e2e0",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#e4e4cc",
+                        "text-main": "#3D4238",
+                        "on-surface": "#1a1c1a",
+                        "on-primary-container": "#213d0b",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f4f3f1",
+                        "success-green": "#87A96B",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#636451",
+                        "background": "#faf9f6",
+                        "on-tertiary-fixed-variant": "#822800",
+                        "inverse-surface": "#2f312f",
+                        "tertiary-fixed-dim": "#ffb59c",
+                        "secondary-fixed-dim": "#c8c8b0",
+                        "tertiary": "#a43c12",
+                        "on-primary-fixed": "#0b2000",
+                        "secondary": "#5e604d",
+                        "sage-deep": "#6B8E51",
+                        "primary-container": "#87a96b",
+                        "coral-muted": "#FF9F80",
+                        "surface-variant": "#e3e2e0",
+                        "surface-container": "#efeeeb",
+                        "secondary-container": "#e1e1c9",
+                        "text-secondary": "#7A7E74",
+                        "outline": "#74796c",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#486730",
+                        "error-container": "#ffdad6",
+                        "surface": "#faf9f6",
+                        "surface-dim": "#dbdad7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#aed18f",
+                        "tertiary-container": "#f97a4c",
+                        "outline-variant": "#c4c8ba",
+                        "primary-fixed": "#c9eea9",
+                        "tertiary-fixed": "#ffdbcf",
+                        "on-background": "#1a1c1a",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#474836",
+                        "on-surface-variant": "#43483d",
+                        "primary-fixed-dim": "#aed18f",
+                        "surface-container-high": "#e9e8e5",
+                        "inverse-on-surface": "#f2f1ee",
+                        "mint-soft": "#D0E8D5",
+                        "primary": "#486730",
+                        "on-tertiary-fixed": "#380c00",
+                        "surface-bright": "#faf9f6",
+                        "on-secondary-fixed": "#1b1d0e",
+                        "on-primary-fixed-variant": "#314e1b",
+                        "missed-alert": "#FF7F50"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "12px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "sm": "8px",
+                        "card-gap": "12px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "xl": "32px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "container-margin": "20px"
+                    },
+                    "fontFamily": {
+                        "title-md": ["Noto Sans KR"],
+                        "label-md": ["Noto Sans KR"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "body-md": ["Noto Sans KR"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-lg": ["Noto Sans KR"],
+                        "title-lg": ["Noto Sans KR"]
+                    },
+                    "fontSize": {
+                        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                        "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                        "headline-md": ["22px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                        "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "title-lg": ["18px", {"lineHeight": "26px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(250, 249, 246, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .safe-pb {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-[100px]">
+<!-- Top App Bar -->
+<header class="bg-background sticky top-0 z-50 flex justify-between items-center w-full px-container-margin py-md">
+<div class="flex items-center gap-md">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-primary" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="text-headline-md font-headline-md font-bold text-primary">반려견 프로필</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="edit">edit</span>
+</button>
+</header>
+<main class="px-container-margin space-y-lg mt-sm">
+<!-- Hero Profile Card -->
+<section class="relative overflow-hidden rounded-[24px] bg-surface-container-lowest shadow-[0_12px_32px_rgba(107,142,81,0.08)] p-lg border border-outline-variant/30">
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-primary-container/10 rounded-full blur-3xl"></div>
+<div class="flex items-center gap-lg relative z-10">
+<div class="relative">
+<div class="w-24 h-24 rounded-full overflow-hidden border-4 border-white shadow-md">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a small, fluffy white Maltese dog named Kong-i, sitting gracefully on a warm ivory textile background. The lighting is soft and diffused, highlighting the dog's gentle eyes and well-groomed fur. The aesthetic is modern and high-end, using a natural color palette consistent with a premium pet care brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPjNwr8nbXI6W3ep0QyTDe3_xmoHnG7Kt-g2xoNwv4F6krJUyNCovVhxKZgabkeLZFBEHtBJ5jmh-HxILqB6RJRl_M6jBWeNLDKdIWPngqV9_CWlixz-c95Iv1yTJv_6wg21U4wxgOAomNWBpnj6W1ATzZvgeXj7eiuWmlMCL0zsXDrII8Hjv5kPahswGs3ofN-01xdigL_Q6_mZY8z4zc5i7yPpIvaj-OVhzLRwUXlilXQMnrGCA1vaUlADmUqexxkalYXlxqUOjR"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-sage-deep text-white p-1 rounded-full border-2 border-white">
+<span class="material-symbols-outlined text-[14px]" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-xs mb-xs">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">콩이</h2>
+<span class="text-secondary text-title-md">(Kong-i)</span>
+</div>
+<div class="flex flex-wrap gap-xs">
+<span class="px-sm py-xs bg-secondary-container text-on-secondary-container rounded-full text-label-md font-label-md">3살</span>
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded-full text-label-md font-label-md">말티즈</span>
+<span class="px-sm py-xs bg-surface-variant text-on-surface-variant rounded-full text-label-md font-label-md">4.2kg</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Basic Information Section -->
+<section class="space-y-md">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="info">info</span>
+<h3 class="text-title-lg font-title-lg text-primary">기본 정보</h3>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md border border-outline-variant/20 shadow-sm space-y-md">
+<div class="flex justify-between items-center py-sm border-b border-outline-variant/10">
+<span class="text-text-secondary font-label-md">생년월일</span>
+<span class="text-text-main font-title-md">2021.05.14</span>
+</div>
+<div class="flex justify-between items-center py-sm border-b border-outline-variant/10">
+<span class="text-text-secondary font-label-md">성별</span>
+<span class="text-text-main font-title-md">남아</span>
+</div>
+<div class="flex justify-between items-center py-sm">
+<span class="text-text-secondary font-label-md">중성화 여부</span>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-success-green text-[18px]" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="text-text-main font-title-md">완료</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Health Information Section (Asymmetric Bento-ish Layout) -->
+<section class="space-y-md">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="health_and_safety">health_and_safety</span>
+<h3 class="text-title-lg font-title-lg text-primary">건강 정보</h3>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="bg-surface-container-lowest p-md rounded-xl border-l-4 border-coral-muted shadow-sm">
+<span class="text-label-md text-text-secondary mb-xs block">알레르기</span>
+<p class="text-title-md text-text-main">닭고기, 옥수수</p>
+</div>
+<div class="bg-surface-container-lowest p-md rounded-xl border-l-4 border-sage-deep shadow-sm">
+<span class="text-label-md text-text-secondary mb-xs block">기만 질환</span>
+<p class="text-title-md text-text-main">슬개골 탈구 1기</p>
+</div>
+<div class="col-span-2 bg-secondary-container/30 p-md rounded-xl border border-secondary-container shadow-sm flex items-start gap-md">
+<div class="bg-secondary-container p-sm rounded-lg">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="medication">medication</span>
+</div>
+<div>
+<span class="text-label-md text-on-secondary-container mb-xs block">복용 중인 약</span>
+<p class="text-title-md text-text-main">심장사상충약 (매달 15일)</p>
+</div>
+</div>
+<div class="col-span-2 bg-surface-container-low p-md rounded-xl border border-outline-variant/20 shadow-sm">
+<div class="flex items-center gap-xs mb-sm">
+<span class="material-symbols-outlined text-missed-alert text-[18px]" data-icon="warning">warning</span>
+<span class="text-label-md text-text-secondary">주의사항</span>
+</div>
+<p class="text-body-md text-text-main leading-relaxed">
+                        낯선 사람의 손길을 경계할 수 있으니 천천히 다가와 주세요. 높은 곳에서 뛰어내리지 않도록 주의가 필요합니다.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Edit Profile Button -->
+<div class="py-lg">
+<button class="w-full bg-primary text-on-primary py-md rounded-xl font-title-lg shadow-lg hover:opacity-90 active:scale-95 transition-all duration-200 flex justify-center items-center gap-sm">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+                프로필 수정하기
+            </button>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Fixed) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-sm pb-safe h-[80px] bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-50 rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-md py-xs">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-label-md font-label-md">홈</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-md py-xs">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="text-label-md font-label-md">캘린더</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-md py-xs">
+<div class="bg-primary text-white p-sm rounded-full -mt-10 shadow-lg active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+</div>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant hover:bg-primary-container/20 rounded-xl transition-colors px-md py-xs">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="text-label-md font-label-md">기록</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-semibold hover:bg-primary-container/20 rounded-xl transition-colors px-md py-xs">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-label-md font-label-md">프로필</span>
+</button>
+</nav>
+<script>
+        // Simple Interaction logic
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('touchstart', () => {
+                btn.style.transform = 'scale(0.96)';
+            });
+            btn.addEventListener('touchend', () => {
+                btn.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body></html>

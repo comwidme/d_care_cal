@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>댕케어 캘린더 - 홈 대시보드</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#651d00",
+                    "surface-container-highest": "#e3e2e0",
+                    "on-error": "#ffffff",
+                    "secondary-fixed": "#e4e4cc",
+                    "text-main": "#3D4238",
+                    "on-surface": "#1a1c1a",
+                    "on-primary-container": "#213d0b",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f4f3f1",
+                    "success-green": "#87A96B",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-container": "#636451",
+                    "background": "#faf9f6",
+                    "on-tertiary-fixed-variant": "#822800",
+                    "inverse-surface": "#2f312f",
+                    "tertiary-fixed-dim": "#ffb59c",
+                    "secondary-fixed-dim": "#c8c8b0",
+                    "tertiary": "#a43c12",
+                    "on-primary-fixed": "#0b2000",
+                    "secondary": "#5e604d",
+                    "sage-deep": "#6B8E51",
+                    "primary-container": "#87a96b",
+                    "coral-muted": "#FF9F80",
+                    "surface-variant": "#e3e2e0",
+                    "surface-container": "#efeeeb",
+                    "secondary-container": "#e1e1c9",
+                    "text-secondary": "#7A7E74",
+                    "outline": "#74796c",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#486730",
+                    "error-container": "#ffdad6",
+                    "surface": "#faf9f6",
+                    "surface-dim": "#dbdad7",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#aed18f",
+                    "tertiary-container": "#f97a4c",
+                    "outline-variant": "#c4c8ba",
+                    "primary-fixed": "#c9eea9",
+                    "tertiary-fixed": "#ffdbcf",
+                    "on-background": "#1a1c1a",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#474836",
+                    "on-surface-variant": "#43483d",
+                    "primary-fixed-dim": "#aed18f",
+                    "surface-container-high": "#e9e8e5",
+                    "inverse-on-surface": "#f2f1ee",
+                    "mint-soft": "#D0E8D5",
+                    "primary": "#486730",
+                    "on-tertiary-fixed": "#380c00",
+                    "surface-bright": "#faf9f6",
+                    "on-secondary-fixed": "#1b1d0e",
+                    "on-primary-fixed-variant": "#314e1b",
+                    "missed-alert": "#FF7F50"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "card-gap": "12px",
+                    "xs": "4px",
+                    "md": "16px",
+                    "xl": "32px",
+                    "base": "4px",
+                    "lg": "24px",
+                    "container-margin": "20px"
+            },
+            "fontFamily": {
+                    "title-md": ["Noto Sans KR"],
+                    "label-md": ["Noto Sans KR"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "body-md": ["Noto Sans KR"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "headline-lg-mobile": ["Plus Jakarta Sans"],
+                    "body-lg": ["Noto Sans KR"],
+                    "title-lg": ["Noto Sans KR"]
+            },
+            "fontSize": {
+                    "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-md": ["22px", {"lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-md": ["14px", {"lineHeight": "22px", "fontWeight": "400"}],
+                    "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                    "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-lg": ["18px", {"lineHeight": "26px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { -webkit-font-smoothing: antialiased; background-color: #faf9f6; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; display: inline-block; }
+        .glass-nav { backdrop-filter: blur(10px); }
+        .ambient-shadow { box-shadow: 0 12px 24px -10px rgba(107, 142, 81, 0.12); }
+        .missed-shadow { box-shadow: 0 12px 24px -10px rgba(255, 127, 80, 0.15); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface font-body-md overflow-x-hidden pb-[100px]">
+<!-- TopAppBar -->
+<header class="bg-background dark:bg-background docked full-width top-0 sticky z-50 flex justify-between items-center w-full px-container-margin py-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="pets">pets</span>
+<h1 class="text-headline-md font-headline-md font-bold text-primary">댕케어 캘린더</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<button class="hover:opacity-80 transition-opacity active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<main class="px-container-margin pt-sm space-y-lg">
+<!-- Dog Summary Card -->
+<section>
+<div class="bg-surface-container-lowest rounded-xl p-md ambient-shadow flex items-center gap-md relative overflow-hidden">
+<div class="w-20 h-20 rounded-full flex-shrink-0 bg-secondary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A portrait of a adorable white Maltese poodle mix with big dark eyes and fluffy white fur, sitting in a sunny, soft-lit modern home with plants in the background. The style is warm, cinematic, and professional, using a soft sage and cream palette consistent with high-end pet care brands." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-XQbUBJfbnZPMTkXBHJMn5roAnGnHFX5g-vPtPBUON8TB6RxSwTwRo_5Oq156g1lKt7fIjeEdY0GcTt6CEbjLsag0AOVZF25q_xTzD2sWr-0LTgEmD9b_TYVd04AlgGoP-4gVR9Vo0iPlsgnZL2jRPI0kuxFPnl7cLg5BW5jrduKkEZG2H5C5uSd3RxnPS4HtF5AFLn6nWB1eLWmUYmHWPKWHhUBDEcURgOOmMUa64C47KgOceeTf0qqaPGJ74FJslKrk8wvX1_df"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center justify-between">
+<h2 class="font-title-lg text-title-lg text-main">콩이</h2>
+<span class="text-label-md font-label-md text-text-secondary bg-surface-container-low px-2 py-0.5 rounded-full">말티푸 · 3살</span>
+</div>
+<p class="text-body-md text-text-secondary mt-xs">4.5kg · 건강한 상태</p>
+<div class="flex flex-wrap gap-xs mt-sm">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">알레르기 있음</span>
+<span class="bg-primary-fixed text-on-primary-fixed-variant text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">월간 구충 관리</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[100px]" data-icon="paws">labs</span>
+</div>
+</div>
+</section>
+<!-- Missed Task Alert -->
+<section>
+<div class="bg-error-container/30 border border-missed-alert/20 rounded-xl p-md missed-shadow flex items-start gap-md border-l-4 border-l-missed-alert">
+<div class="w-10 h-10 rounded-full bg-missed-alert/20 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-missed-alert" data-icon="warning">warning</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-title-md text-on-tertiary-container">놓친 일정이 있어요!</h3>
+<p class="text-body-md text-on-tertiary-container/80">구충제 복용 일정이 2일 지났습니다.</p>
+</div>
+<button class="bg-missed-alert text-white px-3 py-1.5 rounded-lg text-label-md font-bold self-center active:scale-95 transition-all">해결하기</button>
+</div>
+</section>
+<!-- Today's Tasks -->
+<section>
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-title-lg text-title-lg text-main">오늘 할 일</h3>
+<span class="text-primary font-bold text-label-md">3개 남음</span>
+</div>
+<div class="space-y-card-gap">
+<!-- Task Item 1 -->
+<div class="flex items-center gap-md bg-surface-container-lowest p-md rounded-xl ambient-shadow group hover:bg-primary-container/5 transition-colors cursor-pointer">
+<div class="w-6 h-6 rounded border-2 border-outline-variant flex items-center justify-center transition-all group-hover:border-primary">
+<span class="material-symbols-outlined text-primary text-[18px] opacity-0 group-[.checked]:opacity-100" data-icon="check">check</span>
+</div>
+<div class="flex-grow">
+<p class="text-body-lg font-medium text-main">심장사상충 약 먹이기</p>
+<p class="text-label-md text-text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="medical_services">medical_services</span> 영양 및 약
+                        </p>
+</div>
+</div>
+<!-- Task Item 2 -->
+<div class="flex items-center gap-md bg-surface-container-lowest p-md rounded-xl ambient-shadow group hover:bg-primary-container/5 transition-colors cursor-pointer">
+<div class="w-6 h-6 rounded border-2 border-outline-variant flex items-center justify-center transition-all group-hover:border-primary">
+<span class="material-symbols-outlined text-primary text-[18px] opacity-0" data-icon="check">check</span>
+</div>
+<div class="flex-grow">
+<p class="text-body-lg font-medium text-main">산책 30분</p>
+<p class="text-label-md text-text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="directions_walk">directions_walk</span> 야외 활동
+                        </p>
+</div>
+</div>
+<!-- Task Item 3 -->
+<div class="flex items-center gap-md bg-surface-container-lowest p-md rounded-xl ambient-shadow group hover:bg-primary-container/5 transition-colors cursor-pointer">
+<div class="w-6 h-6 rounded border-2 border-outline-variant flex items-center justify-center transition-all group-hover:border-primary">
+<span class="material-symbols-outlined text-primary text-[18px] opacity-0" data-icon="check">check</span>
+</div>
+<div class="flex-grow">
+<p class="text-body-lg font-medium text-main">귀 청소</p>
+<p class="text-label-md text-text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="content_cut">content_cut</span> 위생 관리
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Weekly Schedule Summary -->
+<section>
+<h3 class="font-title-lg text-title-lg text-main mb-md">이번 주 케어 일정</h3>
+<div class="grid grid-cols-4 gap-sm">
+<div class="bg-primary-container/10 border border-primary/20 rounded-xl p-sm flex flex-col items-center">
+<span class="text-label-md text-primary mb-1">화</span>
+<span class="text-title-md text-main">18</span>
+<div class="mt-2 w-1.5 h-1.5 bg-primary rounded-full"></div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-sm flex flex-col items-center opacity-50">
+<span class="text-label-md text-text-secondary mb-1">수</span>
+<span class="text-title-md text-main">19</span>
+</div>
+<div class="bg-tertiary-container/10 border border-tertiary/20 rounded-xl p-sm flex flex-col items-center">
+<span class="text-label-md text-tertiary mb-1">목</span>
+<span class="text-title-md text-main">20</span>
+<div class="mt-2 w-1.5 h-1.5 bg-tertiary rounded-full"></div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-sm flex flex-col items-center">
+<span class="text-label-md text-text-secondary mb-1">금</span>
+<span class="text-title-md text-main">21</span>
+</div>
+</div>
+</section>
+<!-- Recent Logs (Bento Style) -->
+<section class="pb-8">
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-title-lg text-title-lg text-main">최근 기록</h3>
+<button class="text-label-md text-primary font-bold">전체보기</button>
+</div>
+<div class="grid grid-cols-2 gap-card-gap">
+<div class="bg-mint-soft rounded-xl p-md flex flex-col justify-between min-h-[120px] ambient-shadow">
+<span class="material-symbols-outlined text-primary text-[28px]" data-icon="vaccines">vaccines</span>
+<div>
+<p class="text-body-md font-bold text-main">병원 방문</p>
+<p class="text-[10px] text-text-secondary">3일 전 · 예방접종</p>
+</div>
+</div>
+<div class="bg-secondary-container/50 rounded-xl p-md flex flex-col justify-between min-h-[120px] ambient-shadow">
+<span class="material-symbols-outlined text-secondary text-[28px]" data-icon="content_cut">content_cut</span>
+<div>
+<p class="text-body-md font-bold text-main">미용 완료</p>
+<p class="text-[10px] text-text-secondary">어제 · 전체 미용</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-[100px] right-container-margin w-14 h-14 bg-sage-deep text-white rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-all duration-300 z-40" id="fab-button">
+<span class="material-symbols-outlined text-[32px]" data-icon="add">add</span>
+</button>
+<!-- FAB Overlay Menu (Hidden by default) -->
+<div class="fixed inset-0 bg-black/20 backdrop-blur-sm z-30 hidden flex flex-col items-end justify-end px-container-margin pb-[170px] transition-all duration-300 opacity-0" id="fab-menu">
+<div class="space-y-md">
+<button class="flex items-center gap-md bg-white px-4 py-2 rounded-full shadow-md active:scale-95 transition-transform">
+<span class="text-body-md font-medium text-main">기록 작성</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</span>
+</button>
+<button class="flex items-center gap-md bg-white px-4 py-2 rounded-full shadow-md active:scale-95 transition-transform">
+<span class="text-body-md font-medium text-main">일정 추가</span>
+<span class="w-10 h-10 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="calendar_add_on">calendar_add_on</span>
+</span>
+</button>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-sm pb-safe h-[80px] bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md z-50 rounded-t-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-semibold active:scale-90 transition-all duration-300 hover:bg-primary-container/20 rounded-xl px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-label-md font-label-md">홈</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:scale-90 transition-all duration-300 hover:bg-primary-container/20 rounded-xl px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="text-label-md font-label-md">캘린더</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:scale-90 transition-all duration-300 hover:bg-primary-container/20 rounded-xl px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+<span class="text-label-md font-label-md">추가</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:scale-90 transition-all duration-300 hover:bg-primary-container/20 rounded-xl px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="text-label-md font-label-md">기록</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant active:scale-90 transition-all duration-300 hover:bg-primary-container/20 rounded-xl px-4 py-2" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-label-md font-label-md">프로필</span>
+</a>
+</nav>
+<script>
+        const fabButton = document.getElementById('fab-button');
+        const fabMenu = document.getElementById('fab-menu');
+        let isFabOpen = false;
+
+        fabButton.addEventListener('click', (e) => {
+            e.stopPropagation();
+            isFabOpen = !isFabOpen;
+            if (isFabOpen) {
+                fabMenu.classList.remove('hidden');
+                setTimeout(() => {
+                    fabMenu.classList.remove('opacity-0');
+                    fabButton.classList.add('rotate-45');
+                }, 10);
+            } else {
+                closeFab();
+            }
+        });
+
+        document.addEventListener('click', () => {
+            if (isFabOpen) closeFab();
+        });
+
+        function closeFab() {
+            isFabOpen = false;
+            fabMenu.classList.add('opacity-0');
+            fabButton.classList.remove('rotate-45');
+            setTimeout(() => {
+                fabMenu.classList.add('hidden');
+            }, 300);
+        }
+
+        // Checklist micro-interaction
+        document.querySelectorAll('section:nth-of-type(3) .bg-surface-container-lowest').forEach(item => {
+            item.addEventListener('click', function() {
+                this.classList.toggle('checked');
+                const checkbox = this.querySelector('.material-symbols-outlined[data-icon="check"]');
+                const label = this.querySelector('p');
+                if (this.classList.contains('checked')) {
+                    checkbox.classList.remove('opacity-0');
+                    checkbox.classList.add('opacity-100');
+                    label.classList.add('line-through', 'opacity-50');
+                } else {
+                    checkbox.classList.add('opacity-0');
+                    checkbox.classList.remove('opacity-100');
+                    label.classList.remove('line-through', 'opacity-50');
+                }
+            });
+        });
+    </script>
+</body></html>
